@@ -134,7 +134,7 @@
 
 # 📫 Reach Me
 
-📧 Email: **your-email@example.com**
+📧 Email: **sannidhyaverma1@gmail.com**
 
 💼 LinkedIn:
 https://www.linkedin.com/in/sannidhyavermaofficial/
